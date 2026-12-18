@@ -37,11 +37,18 @@ Watch it [on X](https://x.com/meetdoki/status/2129221039653892153) or download [
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Claude finished: the pet brings the news](images/screenshots/1-claude-finished.png) | ![Waiting on you: a permission prompt jumps the queue](images/screenshots/2-waiting-on-you.png) |
-| ![A clear digest of the notifications you missed](images/screenshots/3-clear-digest.png) | ![Ten pets to choose from](images/screenshots/4-nine-pets.png) |
-| ![Focus mode](images/screenshots/5-focus-mode.png) | ![Private by design](images/screenshots/6-private-by-design.png) |
+<p>
+  <img src="images/screenshots/1-claude-finished.png" width="49%" alt="Claude finished: the pet brings the news">
+  <img src="images/screenshots/2-waiting-on-you.png" width="49%" alt="Waiting on you: a permission prompt jumps the queue">
+</p>
+<p>
+  <img src="images/screenshots/3-clear-digest.png" width="49%" alt="A clear digest of the notifications you missed">
+  <img src="images/screenshots/4-nine-pets.png" width="49%" alt="Choose your pet">
+</p>
+<p>
+  <img src="images/screenshots/5-focus-mode.png" width="49%" alt="Focus mode">
+  <img src="images/screenshots/6-private-by-design.png" width="49%" alt="Private by design">
+</p>
 
 ## Meet the pets
 

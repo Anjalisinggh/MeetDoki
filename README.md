@@ -20,6 +20,12 @@
 
 > This repository is Doki's home on GitHub: what it is, pictures, links and press material. Doki is not open source, so there is no code here. To get the app, go to [meetdoki.app](https://www.meetdoki.app/?utm_source=github).
 
+## Launch film
+
+<a href="https://x.com/meetdoki/status/2129221039653892153"><img src="video/doki-launch-film-cover.jpg" width="720" alt="Doki's launch film: Doki runs over and tells you when Claude is done"></a>
+
+Watch it [on X](https://x.com/meetdoki/status/2129221039653892153) or download [`video/doki-launch-film.mp4`](video/doki-launch-film.mp4) (1 min, 720p).
+
 ## What Doki does
 
 - **Agent alerts.** When a Claude Code, Codex, Cursor or Gemini CLI session finishes or needs your OK, the pet walks over with the project's name and one line on what changed, like *"shop finished: coupon codes work at checkout now"*. Click it to jump back to that Terminal or editor window.
@@ -102,7 +108,7 @@ All sticker GIFs are in [`images/stickers`](images/stickers).
 
 ## Press kit
 
-Everything in [`images/`](images) may be used to write about Doki: the app icon (`doki-icon.svg`), the social card (`og.png`), screenshots, pet portraits and stickers. Please link to [meetdoki.app](https://www.meetdoki.app).
+Everything in [`images/`](images) may be used to write about Doki: the app icon (`doki-icon.svg`), the social card (`og.png`), screenshots, pet portraits and stickers, plus the launch film in [`video/`](video). Please link to [meetdoki.app](https://www.meetdoki.app).
 
 ## About
 
